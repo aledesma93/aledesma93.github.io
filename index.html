@@ -31,7 +31,7 @@
 
   <main>
     <!-- HERO -->
-    <section class="hero">
+    <section class="hero reveal">
       <div class="container">
         <h2>Construyo aplicaciones web modernas y mantenibles.</h2>
         <p>
@@ -47,7 +47,7 @@
     </section>
 
     <!-- SOBRE MI -->
-    <section id="sobre-mi" class="section">
+    <section id="sobre-mi" class="section reveal">
       <div class="container grid-2">
       <div class="sobre-mi-texto">
   <h3>Sobre mí</h3>
@@ -83,7 +83,7 @@
     </section>
 
     <!-- EXPERIENCIA -->
-    <section id="experiencia" class="section">
+    <section id="experiencia" class="section reveal">
       <div class="container">
         <h3>Experiencia</h3>
         <article class="xp card">
@@ -164,37 +164,48 @@
       </div>
     </section>
     <!-- PROYECTOS (DEMO) -->
-<section id="proyectos" class="section">
+<section id="proyectos" class="section reveal">
   <div class="container">
     <h3>Proyectos (Demo)</h3>
 
     <div class="cards-2" style="grid-template-columns:repeat(3,1fr); gap:18px; margin-top:12px;">
+
       <div class="card project-card">
+        <div class="card-image">
+          <img src="https://http2.mlstatic.com/frontend-assets/ui-navigation/5.19.1/mercadolibre/logo__large_plus.png" alt="Demo Web de Compras - MercadoLibre">
+        </div>
         <h4>Web de Compras — Demo</h4>
         <p class="muted">Tienda online con catálogo, carrito y pasarela de pago (prototipo).</p>
         <p>Rol: Frontend / Integración API · Tecnologías: Angular, Stripe (mock)</p>
         <p style="margin-top:10px;">
-          <a class="btn-ghost" href="https://www.mercadolibre.com.ar" target="_blank" rel="noopener">Ver demo</a>
+          <a class="btn-ghost" href="https://www.mercadolibre.com.ar" target="_blank" rel="noopener">Ver demo (mercadolibre)</a>
         </p>
       </div>
 
       <div class="card project-card">
+        <div class="card-image">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/cc/Uber_logo_2018.png" alt="Demo Sistema de Remises - Uber">
+        </div>
         <h4>Sistema de Remises — Demo</h4>
         <p class="muted">App mock para solicitud y gestión de viajes con geolocalización.</p>
         <p>Rol: Backend / Orquestación · Tecnologías: Node.js, Socket.IO (simulado)</p>
         <p style="margin-top:10px;">
-          <a class="btn-ghost" href="https://www.uber.com" target="_blank" rel="noopener">Ver demo</a>
+          <a class="btn-ghost" href="https://www.uber.com" target="_blank" rel="noopener">Ver demo (uber)</a>
         </p>
       </div>
 
       <div class="card project-card">
+        <div class="card-image">
+          <img src="https://www.cronista.com/files/image/689/689328/65253e5ab654a.png" alt="Demo Portal de Reservas - Booking">
+        </div>
         <h4>Portal de Reservas — Demo</h4>
         <p class="muted">Plataforma de reservas y gestión de disponibilidad.</p>
-        <p>Rol: Full Stack · Tecnologías: PHP/Laravel, MySQL (demo)</p>
+        <p>Rol: Full Stack · Tecnologías: PHP/Laravel, MySQL</p>
         <p style="margin-top:10px;">
-          <a class="btn-ghost" href="https://www.booking.com" target="_blank" rel="noopener">Ver demo</a>
+          <a class="btn-ghost" href="https://www.booking.com" target="_blank" rel="noopener">Ver demo (booking)</a>
         </p>
       </div>
+
     </div>
 
     <p class="muted" style="margin-top:12px; font-size:.95rem;">
@@ -204,8 +215,9 @@
 </section>
 
 
+
     <!-- SKILLS -->
-    <section id="skills" class="section">
+    <section id="skills" class="section reveal">
       <div class="container">
         <h3>Skills</h3>
 
