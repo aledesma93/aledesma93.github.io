@@ -114,10 +114,10 @@ html[data-theme="light"] .site-footer{background:rgba(255,255,255,.6)}
   --surface: #11151a;
   --muted: #9aa4af;
   --text: #e9edf2;
-  --brand: #7c3aed;   /* violeta */
-  --brand-2: #22d3ee; /* cian */
-  --accent-1: #ec4899; /* fucsia */
-  --accent-2: #f97316; /* naranja */
+  --brand: #7c3aed;  
+  --brand-2: #22d3ee; 
+  --accent-1: #ec4899; 
+  --accent-2: #f97316; 
   --card: #0f1318;
   --border: #1e252d;
 }
@@ -135,7 +135,7 @@ html[data-theme="light"]{
 }
 h2, h3{
   font-weight: 700;
-  color: var(--text); /* fallback por defecto */
+  color: var(--text); 
   background: linear-gradient(135deg,var(--brand),var(--brand-2),var(--accent-1));
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -185,7 +185,7 @@ h2, h3{
   background: var(--accent-2);
   color:#fff;
 }
-/* Píldoras (modo oscuro) */
+
 .pill{
   border:none;
   border-radius:999px;
@@ -193,9 +193,8 @@ h2, h3{
   font-size:.85rem;
   font-weight:600;
   background: linear-gradient(135deg,var(--brand-2),var(--accent-1));
-  color:#fff; /* texto blanco en oscuro */
+  color:#fff; 
 }
-/* Tags en oscuro */
 .tags li{
   padding:6px 10px;
   border-radius:999px;
@@ -205,16 +204,14 @@ h2, h3{
   color:#fff;
 }
 
-/* Tags en claro */
 html[data-theme="light"] .tags li{
   background: linear-gradient(135deg,var(--brand-2),var(--accent-1));
   color:#0b0d10;
 }
 
-/* Píldoras (modo claro) */
 html[data-theme="light"] .pill{
   background: linear-gradient(135deg,var(--brand),var(--accent-2));
-  color:#0b0d10; /* texto oscuro en claro */
+  color:#0b0d10; 
 }
 
 
@@ -232,7 +229,7 @@ html[data-theme="light"] .pill{
   align-items: center;
   justify-content: center;
   padding: 0;
-  border: none; /* eliminamos borde del card */
+  border: none; 
   background: none;
   box-shadow: none;
 }
@@ -240,10 +237,10 @@ html[data-theme="light"] .pill{
 .sobre-mi-foto img{
   width: 100%;
   max-width: 250px;
-  aspect-ratio: 1/1; /* cuadrado */
-  border-radius: 50%; /* círculo estilo avatar */
+  aspect-ratio: 1/1; 
+  border-radius: 50%; 
   object-fit: cover;
-  border: 3px solid var(--accent-1); /* contorno colorido */
+  border: 3px solid var(--accent-1); 
   box-shadow: 0 8px 20px rgba(0,0,0,.25);
 }
 .project-card .card-image{
@@ -310,3 +307,56 @@ body::after{
   50%{ transform: translate(-35px,-25px) scale(1.15) }
 }
 
+/* Tipografía fluida */
+:root{
+  --fs-h1: clamp(1.6rem, 1.2rem + 2vw, 2.4rem);
+  --fs-h2: clamp(1.4rem, 1.1rem + 1.6vw, 2rem);
+  --fs-h3: clamp(1.1rem, 1rem + 1vw, 1.6rem);
+  --fs-p:  clamp(.95rem, .9rem + .4vw, 1rem);
+}
+h1{font-size:var(--fs-h1)} h2{font-size:var(--fs-h2)} h3{font-size:var(--fs-h3)}
+body{font-size:var(--fs-p)}
+
+/* Contenedor con padding adaptable */
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+@media (max-width:480px){ .container{padding:0 14px} }
+
+/* Grillas fluidas */
+.grid-2{display:grid; grid-template-columns:1.2fr .8fr; gap:24px}
+@media (max-width:960px){ .grid-2{grid-template-columns:1fr} }
+
+/* Cards responsivas: auto-fit */
+.cards-2{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+@media (max-width:1100px){ .cards-2{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:700px){ .cards-2{grid-template-columns:1fr} }
+
+/* Nav responsive */
+.only-mobile{display:none}
+.nav{display:flex; gap:12px; align-items:center; flex-wrap:wrap}
+@media (max-width:820px){
+  .only-mobile{display:inline-flex}
+  .nav a{display:none} 
+  .nav.open a{display:inline-block; width:100%} 
+  .nav{align-items:flex-start}
+}
+
+/* Hero y secciones con espacio compacto en móvil */
+.section{padding:64px 0}
+.hero{padding:64px 0 36px}
+@media (max-width:700px){ .section{padding:42px 0} .hero{padding:48px 0 28px} }
+
+/* Foto sobre mí: tamaños en móvil */
+.sobre-mi-foto img{
+  max-width: 260px;
+  width: 100%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+@media (max-width:960px){
+  .sobre-mi-foto{justify-content:flex-start}
+  .sobre-mi-foto img{max-width:200px}
+}
+
+/* Imágenes de proyectos */
+.project-card .card-image{height: 140px}
+@media (max-width:700px){ .project-card .card-image{height:120px} }

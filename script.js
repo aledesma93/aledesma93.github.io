@@ -56,3 +56,7 @@ const io = new IntersectionObserver((entries)=>{
 
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
+// Menú móvil
+document.getElementById('menuToggle')?.addEventListener('click', ()=>{
+  document.querySelector('.nav')?.classList.toggle('open');
+});
